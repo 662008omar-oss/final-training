@@ -1,0 +1,6 @@
+{
+  "name": "TM112 Python Exam Prep Studio",
+  "description": "Comprehensive Final Exam Preparation Platform for TM112 / AOU Lecture 3: Introduction to Python — 200 theory questions, 20 practical programming problems, 49 traced code examples, and exam-trap cheat sheet.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
